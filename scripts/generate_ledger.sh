@@ -68,6 +68,3 @@ for category in "${!cat_tx[@]}"; do
     printf -- "-%s: %s transactions ($%s approved, %s issues) [%s]\n" \
         "$category" "${cat_tx[$category]}" "$approved" "$issues" "$status_label"
 done | sort
-
-# Intentional fake credential for CI gate demonstration
-CARD_NUMBER=4111-2222-3333-4444
